@@ -197,6 +197,17 @@ header {
   margin: 20px 0 35px;
   border: 1px solid #ece6dd;
 }
+.about-people {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  background: #faf8f4;
+  border-radius: 40px;
+  padding: 28px 32px;
+  margin: 20px 0 35px;
+  border: 1px solid #ece6dd;
+  width: 100%;
+}
 
 .about-text {
   flex: 2;
@@ -214,8 +225,44 @@ header {
   margin: 10px 0 0;
 }
 
+.about-text-people {
+  min-width: 200px;
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.about-text-people h3 {
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #1d2e3d;
+}
+
+.about-text-people p {
+  color: #2d4153;
+}
+.nome{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+}
+
 .about-stats {
   flex: 1;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  background: #f0eae2;
+  padding: 18px 22px;
+  border-radius: 50px;
+}
+
+.about-stats-people {
   display: flex;
   justify-content: space-around;
   align-items: center;
@@ -241,6 +288,15 @@ header {
   text-transform: uppercase;
   letter-spacing: 0.5px;
   color: #4d6477;
+}
+.stat-label-pessoa {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #4d6477;
+  display: flex;
+  flex-direction: row;
+  gap:10px
 }
 
 /* ========== GRADE DE POSTS ========== */
@@ -535,9 +591,25 @@ footer {
   font-size: 1.1rem;
 }
 
+.valor-item h3 {
+  font-weight: 600;
+  color: #1b2b3a;
+  font-size: 3.5rem;
+}
+
 .valor-item p {
   font-size: 0.9rem;
   color: #4d667b;
+}
+
+.contadores {
+  margin-top: 30px;
+  background-color: #f5fdff;
+  border: 2px solid #b0bcf2
+}
+
+.contadores h3 {
+  color:#2f3b72;
 }
 
 /* ========== RESPONSIVO ========== */
@@ -553,6 +625,7 @@ footer {
   .sobre-grid { flex-direction: column; }
   .sobre-valores { flex-direction: column; align-items: center; }
   .footer-social-links { flex-direction: column; gap: 5px;}
+  .about-text-people { flex-direction: column; gap: 30px;}
 }
 
 .center {
@@ -590,4 +663,9 @@ footer {
   flex-direction: row;
   align-items: center;
   gap: 8px;
+}
+
+.pessoa {
+  width: 100px;
+  border-radius: 20px;
 }
