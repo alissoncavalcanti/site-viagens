@@ -416,18 +416,25 @@ footer {
   padding-top: 28px;
   border-top: 2px solid #ede8df;
   display: flex;
-  flex-wrap: wrap;
+  /* flex-wrap: wrap; */
   justify-content: space-between;
   align-items: center;
   gap: 16px;
   color: #4a5f70;
   font-size: 0.95rem;
+  flex-direction: row;
+}
+
+.footer-social-links {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
 }
 
 .footer-social a {
   color: #3b5468;
   text-decoration: none;
-  margin-left: 28px;
+  /* margin-left: 28px; */
   font-weight: 450;
   border-bottom: 1px dotted transparent;
   transition: 0.1s;
@@ -435,6 +442,10 @@ footer {
 
 .footer-social a:hover {
   border-bottom-color: #3b5468;
+}
+
+.footer-social h4 {
+  text-align: center;
 }
 
 /* ============================================================
@@ -539,9 +550,9 @@ footer {
   .about-stats { width: 100%; justify-content: space-around; }
   .logo h1 { font-size: 1.8rem; }
   .newsletter-box { padding: 30px 20px; }
-  .footer-social a { margin: 0 12px; }
   .sobre-grid { flex-direction: column; }
   .sobre-valores { flex-direction: column; align-items: center; }
+  .footer-social-links { flex-direction: column; gap: 5px;}
 }
 
 .center {
