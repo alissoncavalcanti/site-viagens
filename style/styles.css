@@ -558,3 +558,36 @@ footer {
 .center {
   justify-content: center;
 }
+
+#busca {
+  padding: 10px;
+  border-radius: 15px;
+  border: 1px solid #e3de9c
+}
+
+#buscar {
+  padding: 5px 15px;
+  border-radius: 15px;
+  background-color: #e3de9c;
+  border:none
+}
+
+#buscar:hover {
+  background-color: #969368;
+  cursor: pointer;
+}
+
+.material-symbols-outlined {
+  color: #817e51
+}
+
+.material-symbols-outlined:hover {
+  color: white;
+}
+
+#div-busca{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
