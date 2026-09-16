@@ -642,12 +642,14 @@ footer {
   padding: 5px 15px;
   border-radius: 15px;
   background-color: #e3de9c;
-  border:none
+  border:none;
+  transition: 0.3s;
 }
 
 #buscar:hover {
   background-color: #969368;
   cursor: pointer;
+ 
 }
 
 .material-symbols-outlined {
