@@ -15,7 +15,7 @@ contador.innerText = aleatorio;
 const btn = document.querySelector("#buscar");
 
 btn.addEventListener("click", () => {
-    alert("Você buscou")
+    alert("Aguarde Busca")
 })
 
 // Condicional de número de visitas que aparece no console
