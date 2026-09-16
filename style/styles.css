@@ -399,6 +399,11 @@ header {
   letter-spacing: 0.2px;
 }
 
+/*.tag-novo {
+background-color: #cf7864;
+color:#ffffff;
+}*/
+
 /* ========== NEWSLETTER ========== */
 .newsletter-box {
   margin: 50px 0 20px;
