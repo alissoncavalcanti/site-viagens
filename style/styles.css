@@ -399,11 +399,6 @@ header {
   letter-spacing: 0.2px;
 }
 
-/*.tag-novo {
-background-color: #cf7864;
-color:#ffffff;
-}*/
-
 /* ========== NEWSLETTER ========== */
 .newsletter-box {
   margin: 50px 0 20px;
@@ -679,4 +674,14 @@ footer {
 
 .um-terco {
   width: 40%
+}
+
+.tag-novo {
+  background-color: #cf7864;
+  color:#ffffff;
+  padding: 4px 16px;
+  border-radius: 40px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.2px;
 }
