@@ -640,7 +640,12 @@ footer {
 #busca {
   padding: 10px;
   border-radius: 15px;
-  border: 1px solid #e3de9c
+  border: 1px solid #e3de9c;
+  width: 33vw;
+  max-width: 300px;
+  min-width: 50px;
+  font-size: 1.1rem;
+
 }
 
 #buscar {
