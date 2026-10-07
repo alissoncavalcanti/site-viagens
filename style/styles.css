@@ -678,8 +678,16 @@ footer {
 }
 
 .pessoa {
-  width: 100px;
+  width: 150px;
+  height: 100px;
+  object-fit: cover;
   border-radius: 20px;
+  border: 1px solid #cf7864;
+}
+
+.pessoa:hover {
+  scale: 1.05;
+  transition: 0.25s;
 }
 
 .um-terco {
