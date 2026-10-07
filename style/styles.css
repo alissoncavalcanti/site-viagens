@@ -502,6 +502,11 @@ footer {
 
 .footer-social h4 {
   text-align: center;
+  color: #cf7864; 
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
 }
 
 /* ============================================================
