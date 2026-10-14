@@ -582,6 +582,12 @@ footer {
 .valor-item {
   text-align: center;
   flex: 1 1 120px;
+  transition: 0.25s;
+}
+
+.valor-item:hover{
+  color: rgb(47, 5, 87);
+  background: #dcebeb;
 }
 
 .valor-item span {
