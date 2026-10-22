@@ -500,6 +500,21 @@ footer {
   border-bottom-color: #3b5468;
 }
 
+ .footer-social-links a{
+  background: #f0eae2;
+  padding: 6px 14px;
+  border-radius: 40px;
+  font-size: 0.85rem;
+ }
+
+ .footer-social-links a:hover:{
+  background: #1f2e3b;
+  color: white;
+  scale: 1.2;
+  transition: 0.3s;
+ }
+
+
 .footer-social h4 {
   text-align: center;
   color: #cf7864; 
